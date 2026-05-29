@@ -1,0 +1,210 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+nav{
+    position:absolute;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+    z-index:10;
+}
+
+nav h2{
+    color:white;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.btn-nav{
+    background:#7a0d0d;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    cursor:pointer;
+}
+
+.hero{
+    height:100vh;
+    background-image:url("imagem/capa.png");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    display:flex;
+    align-items:center;
+    padding-left:100px;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-text{
+    position:relative;
+    z-index:2;
+}
+
+.hero-text h1{
+    font-size:90px;
+    font-weight:bold;
+}
+
+.hero-text h3{
+    color:#c0392b;
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.hero-text p{
+    font-size:24px;
+    line-height:1.5;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn-red{
+    background:#8b0000;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn-dark{
+    background:transparent;
+    color:white;
+    border:1px solid white;
+    padding:18px 35px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.sobre{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    padding:100px;
+    flex-wrap:wrap;
+    background:#080808;
+}
+
+.box-jogo img{
+    width:350px;
+    box-shadow:0 0 30px rgba(255,0,0,0.3);
+}
+
+.texto-sobre{
+    max-width:600px;
+}
+
+.texto-sobre span{
+    color:#c0392b;
+    letter-spacing:2px;
+}
+
+.texto-sobre h2{
+    font-size:55px;
+    margin:20px 0;
+}
+
+.texto-sobre p{
+    color:#ccc;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.features{
+    display:flex;
+    gap:30px;
+}
+
+.feature{
+    background:#111;
+    padding:25px;
+    width:140px;
+    text-align:center;
+    border:1px solid #222;
+}
+
+.galeria{
+    padding:80px;
+    text-align:center;
+}
+
+.galeria h2{
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.grid img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:0.3s;
+}
+
+.grid img:hover{
+    transform:scale(1.03);
+}
+
+.cta{
+    background:url("img/capa.jpg");
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.cta h2{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:25px;
+    margin-bottom:35px;
+    color:#ddd;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    color:#888;
+}
